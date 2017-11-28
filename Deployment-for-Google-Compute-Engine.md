@@ -1,4 +1,3 @@
-# Deployment for Google Compute Engine
 Set the project_id :
 
     $ export PROJECT_ID="$(gcloud config get-value project -q)"
