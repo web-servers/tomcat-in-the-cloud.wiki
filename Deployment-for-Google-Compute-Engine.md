@@ -64,5 +64,7 @@ Scale to 3 replicas :
     $ kubectl scale deployment tomcat-web --replicas=3
 
 ## References
-* Installation and configuration of Google Cloud SDK on Red Hat Linux, Cent OS and Fedora 
+* Quickstart for Red Hat and Centos               
 https://cloud.google.com/sdk/docs/quickstart-redhat-centos
+* Deploying a containerized web application   
+https://cloud.google.com/kubernetes-engine/docs/tutorials/hello-app
