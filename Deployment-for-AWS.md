@@ -6,10 +6,21 @@ Install AWS CLI :
 Configure AWS CLI : 
 
     $ aws configure
-      AWS Access Key ID [None]: AKIAJEDJ4NP2AAZ6ELKQ
-      AWS Secret Access Key [None]: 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
+      AWS Access Key ID [None]: [Access Key ID]
+      AWS Secret Access Key [None]: [Secret Access Key]
       Default region name [None]: eu-central-1
       Default output format [None]: json
+
+AWS Access Key ID and AWS Secret Access Key are your account credentials the following sub-chapiter gives you a procedure on how to get them.
+
+### Get Access Key ID and Secret Access Key
+1. Open the [IAM console](https://console.aws.amazon.com/iam/home)
+2. In the navigation pane of the console, choose Users.
+3. Choose your IAM user name (not the check box).
+4. Choose the Security credentials tab and then choose Create access key.
+5. To see the new access key, choose **Show**. Your credentials will look something like this:
+    * Access key ID: AKIAIOSFODNN7EXAMPLE
+    * Secret access key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 
 ## Build and push a docker image
 Get docker login :
