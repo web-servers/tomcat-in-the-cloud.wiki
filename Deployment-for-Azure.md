@@ -12,15 +12,15 @@ Create and run a cluster :
 
     $  az aks create --resource-group tomcatResourceGroup --name tomcatCluster --generate-ssh-keys --agent-count 1
 
-Build image :
+Build the docker image :
 
     $ docker build . --tag tomcatinthecloud.azurecr.io/samples/tomcatinthecloud
 
-Push image :
+Push the image :
 
     $ docker push tomcatinthecloud.azurecr.io/samples/tomcatinthecloud
 
-Run image :
+Run it :
 
     $ kubectl run tomcat-azure-1 --image=tomcatinthecloud.azurecr.io/samples/tomcatinthecloud --port=8080
 
