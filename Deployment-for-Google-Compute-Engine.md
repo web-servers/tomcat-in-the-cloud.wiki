@@ -49,7 +49,7 @@ Create a Kubernetes Container Cluster :
 
 Deploy application, listening on port 8080 :
 
-    $ run tomcat-web --image=gcr.io/${PROJECT_ID}/tomcat-in-the-cloud:v1 --port 8080
+    $ kubectl run tomcat-web --image=gcr.io/${PROJECT_ID}/tomcat-in-the-cloud:v1 --port 8080
 
 Expose webapp on the internet (port 80) :
 
