@@ -16,9 +16,11 @@ Run the following script to install the Google Cloud SDK :
     gpgcheck=1
     repo_gpgcheck=1
     gpgkey=https://packages.cloud.google.com/yum/doc/yum-key.gpg
-    https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
+           https://packages.cloud.google.com/yum/doc/rpm-package-key.gpg
     EOM
-
+    
+    # The indentation for the 2nd line of gpgkey is important.
+    
     # Install the Cloud SDK
     yum install google-cloud-sdk
 
