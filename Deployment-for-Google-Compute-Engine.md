@@ -3,6 +3,7 @@
 2. Create or select a project.
 3. Wait for the API and related services to be enabled. This can take several minutes.
 4. [Enable billing](https://cloud.google.com/billing/docs/how-to/modify-project?visit_id=1-636474745958210931-1883118929&rd=1#enable-billing) for your project.
+5. Connect to your cluster : `$ gcloud container clusters get-credentials [clusterName] --zone [zone] --project [project_id]`
 
 ## Install and initialize the Google Cloud SDK
 Run the following script to install the Google Cloud SDK :
