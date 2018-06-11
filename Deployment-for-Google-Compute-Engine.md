@@ -40,7 +40,7 @@ Build the docker image :
 
 Push the image to the Container Registry :
 
-    $ gcloud docker -- push gcr.io/tomcat-in-the-cloud/tomcat-in-the-cloud:v1
+    $ gcloud docker -- push gcr.io/${PROJECT_ID}/tomcat-in-the-cloud:v1
 
 Create a Kubernetes Container Cluster :
 
