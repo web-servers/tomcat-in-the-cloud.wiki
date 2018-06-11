@@ -23,19 +23,23 @@ Create a resource group :
 
 Create and run a cluster :
 
-    $  az aks create --resource-group tomcatResourceGroup --name tomcatCluster --generate-ssh-keys --agent-count 1
+    $  az aks create --resource-group tomcatResourceGroup --name tomcatCluster --generate-ssh-keys
 
-Build the docker image :
+Build the docker image (the war file must be located at the root of the repo) :
 
-    $ docker build . --tag tomcatinthecloud.azurecr.io/samples/tomcatinthecloud
+    $ docker build --build-arg war=<war file> --build-arg registry_id=default --tag <azure-account>.azurecr.io/samples/tomcatinthecloud .
 
 Push the image :
 
-    $ docker push tomcatinthecloud.azurecr.io/samples/tomcatinthecloud
+    $ docker push <azure-account>.azurecr.io/samples/tomcatinthecloud
+
+Configure local kube config :
+
+    $ az aks get-credentials --resource-group tomcatResourceGroup --name tomcatCluster
 
 Run it :
 
-    $ kubectl run tomcat-azure-1 --image=tomcatinthecloud.azurecr.io/samples/tomcatinthecloud --port=8080
+    $ kubectl run tomcat-azure-1 --image=<azure-account>.azurecr.io/samples/tomcatinthecloud --port=8080
 
 Scale to 3 replicas :
 
