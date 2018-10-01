@@ -84,7 +84,7 @@ Create a service account with a role that allows the pods to view their peers
 kubectl create -f serviceaccount.yaml
 ```
 
-Create deployment on port 8080 using the previously create service account
+Create deployment on port 8080 using the previously created service account. We'll call our deployment "tomcat-web" but feel free to give it the name you'd like.
 ```sh
 kubectl run tomcat-web kubectl run tomcat-web --image=gcr.io/${PROJECT_ID}/tomcat-in-the-cloud:v1 --port 8080 --serviceaccount="tomcat-in-the-cloud"
 ```
