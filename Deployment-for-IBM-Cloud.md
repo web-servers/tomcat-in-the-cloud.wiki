@@ -1,19 +1,20 @@
 ## Set up IBM Cloud
-1. Download and install a few CLI tools and the IBM Kubernetes Service plug-in.
+1. If not already done, start by creating a [new registration](https://console.bluemix.net/registration/) of your choice on IBM Cloud. Then follow the proceedure and create your first cluster.
+2. Download and install a few CLI tools and the IBM Kubernetes Service plug-in.
 ```sh
 curl -fsSL https://clis.ng.bluemix.net/install/linux | sh
 ```
-2. Log in to your IBM Cloud account.
+3. Log in to your IBM Cloud account.
 ```sh
 ibmcloud login -a https://api.eu-de.bluemix.net --sso [federated ID]
 ```
-3. Download your kubeconfig from [your cluster admin page](https://console.bluemix.net/docs/cli/reference/ibmcloud/download_cli.html#install_use) (under access after selecting your cluster) and export them in `~/.bluemix/`
+4. Download your kubeconfig from [your cluster admin page](https://console.bluemix.net/docs/cli/reference/ibmcloud/download_cli.html#install_use) (under access after selecting your cluster) and export them in `~/.bluemix/`
 
-4. Set the `KUBECONFIG` environment variable.
+5. Set the `KUBECONFIG` environment variable.
 ```sh
 export KUBECONFIG=/home/$USER/.bluemix/kubeconfig/kube-config-mil01-tomcat-cluster.yml
 ```
-5. Verify that you can connect to your cluster by listing your worker nodes.
+6. Verify that you can connect to your cluster by listing your worker nodes.
 ```sh
 kubectl get nodes
 ```
